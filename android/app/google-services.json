@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "262727377263",
+    "project_id": "delivery-app-3d3cf",
+    "storage_bucket": "delivery-app-3d3cf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:262727377263:android:15d7e80fc80561712ec89a",
+        "android_client_info": {
+          "package_name": "com.example.sanity_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAX2LM7ODvdQg3TIaysJdtshWYbEpeEAg4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
